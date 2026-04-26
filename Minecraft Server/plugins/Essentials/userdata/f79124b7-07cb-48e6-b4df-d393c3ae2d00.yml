@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 192.168.1.72
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1773488661217
+  login: 1773488626622
+money: '0'
+last-account-name: Naruto5371
+logoutlocation:
+  world: d9bd0417-b915-4bfb-9678-369e3bdbd870
+  world-name: world
+  x: 903.8004411547066
+  y: 64.0
+  z: 751.3102953084202
+  yaw: 47.8502197265625
+  pitch: 18.75
